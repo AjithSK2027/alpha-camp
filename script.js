@@ -151,8 +151,7 @@
 
   function initTheme() {
     var saved = window.localStorage.getItem("campAlphaTheme");
-    var systemDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    setTheme(saved || (systemDark ? "dark" : "light"));
+    setTheme(saved || "dark");
     qsa("[data-theme-toggle]").forEach(function (button) {
       on(button, "click", function () {
         setTheme(root.getAttribute("data-theme") === "dark" ? "light" : "dark");
