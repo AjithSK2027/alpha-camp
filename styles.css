@@ -2509,3 +2509,68 @@ label, .form-label { color: var(--forest-strong); font-size: .75rem; font-weight
   .hero-actions .btn:first-child { grid-column: auto; }
   .trust-pills span { width: 100%; }
 }
+
+
+/* Dark theme companion: preserve the same hierarchy without beige surfaces. */
+[data-theme="dark"] body { background: #101613; color: #e9eee8; }
+[data-theme="dark"] .site-header { background: rgba(16,22,19,.94); border-color: rgba(247,241,232,.1); }
+[data-theme="dark"] .brand-name, [data-theme="dark"] .nav-links a { color: #e8f0e9; }
+[data-theme="dark"] .brand-tagline { color: #aebbb1; }
+[data-theme="dark"] .nav-links a:hover,
+[data-theme="dark"] .nav-links a:focus-visible,
+[data-theme="dark"] .nav-links a[aria-current="page"] { background: rgba(140,197,167,.12); color: #e8f5ed; }
+[data-theme="dark"] [data-theme-toggle] { color: #e8f5ed; border-color: rgba(247,241,232,.2); }
+[data-theme="dark"] .section-alt { background: #17211d; }
+[data-theme="dark"] .section-title,
+[data-theme="dark"] .split-copy h2,
+[data-theme="dark"] .card h3,
+[data-theme="dark"] .story-card h3,
+[data-theme="dark"] .stay-card h3,
+[data-theme="dark"] .experience-card h3,
+[data-theme="dark"] .attraction-card h3,
+[data-theme="dark"] .contact-card h3,
+[data-theme="dark"] .capacity-card h3,
+[data-theme="dark"] .tariff-card h3,
+[data-theme="dark"] .policy-card h3,
+[data-theme="dark"] .review-card h3,
+[data-theme="dark"] .seo-link-card h3,
+[data-theme="dark"] .faq-question { color: #e8f5ed; }
+[data-theme="dark"] .section-text,
+[data-theme="dark"] .lead,
+[data-theme="dark"] .split-copy p,
+[data-theme="dark"] .card p,
+[data-theme="dark"] .story-card p,
+[data-theme="dark"] .stay-card p,
+[data-theme="dark"] .experience-card p,
+[data-theme="dark"] .attraction-card p,
+[data-theme="dark"] .contact-card p,
+[data-theme="dark"] .capacity-card p,
+[data-theme="dark"] .tariff-card p,
+[data-theme="dark"] .policy-card p,
+[data-theme="dark"] .review-card p,
+[data-theme="dark"] .seo-link-card p,
+[data-theme="dark"] .fine-print { color: #b9c5bc; }
+[data-theme="dark"] .card,
+[data-theme="dark"] .story-card,
+[data-theme="dark"] .stay-card,
+[data-theme="dark"] .experience-card,
+[data-theme="dark"] .attraction-card,
+[data-theme="dark"] .faq-item,
+[data-theme="dark"] .contact-card,
+[data-theme="dark"] .capacity-card,
+[data-theme="dark"] .tariff-card,
+[data-theme="dark"] .policy-card,
+[data-theme="dark"] .review-card,
+[data-theme="dark"] .seo-link-card { background: #1d2c25; }
+[data-theme="dark"] .caption-card { background: rgba(23,33,29,.96); }
+[data-theme="dark"] .caption-card strong { color: #e8f5ed; }
+[data-theme="dark"] .caption-card span { color: #b9c5bc; }
+[data-theme="dark"] .tariff-price-option .price { color: #e8f5ed; }
+[data-theme="dark"] .tariff-price-option .price small,
+[data-theme="dark"] .tariff-price-option > span:first-child { color: #b9c5bc; }
+[data-theme="dark"] input,
+[data-theme="dark"] select,
+[data-theme="dark"] textarea { background: #17211d !important; color: #f7f1e8 !important; border-color: rgba(247,241,232,.2) !important; }
+[data-theme="dark"] .nav-links { background: #17211d; }
+[data-theme="dark"] .mobile-sticky-cta,
+[data-theme="dark"] .cookie-consent { background: #17211d; color: #e8f5ed; }
