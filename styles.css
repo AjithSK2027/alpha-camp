@@ -3172,3 +3172,9 @@ body { background: var(--warm); color: var(--charcoal); font-family: var(--ui-fo
   [data-theme="light"] .site-header .nav-links { background: #FFFFFF; border-color: #E5E5E5; }
   [data-theme="light"] .site-header .nav-links a { color: #141414; }
 }
+
+@media (max-width:780px) {
+  .site-header .nav-actions .icon-button { display:inline-grid; }
+  .site-header .nav-actions { gap:8px; }
+  .site-header .nav-actions [data-theme-toggle] { min-width:48px; }
+}
