@@ -2034,3 +2034,44 @@ button {
     transition-duration: 0.001ms !important;
   }
 }
+
+
+/* Dual accommodation pricing inside the existing meal-plan tariff cards */
+.tariff-prices {
+  display: grid;
+  gap: 0.8rem;
+  margin: 0.85rem 0 1rem;
+}
+.tariff-price-option {
+  display: grid;
+  grid-template-columns: minmax(4.5rem, 0.55fr) minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--line);
+}
+.tariff-price-option:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.tariff-price-option > span:first-child {
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+.tariff-price-option .price {
+  margin: 0;
+  font-size: clamp(1.4rem, 2vw, 2rem);
+  line-height: 1.1;
+}
+.tariff-price-option .price small {
+  display: inline-block;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: 0.68rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.tariff-discount-note {
+  margin-top: 0.9rem;
+}
