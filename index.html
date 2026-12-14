@@ -65,10 +65,14 @@
           { "@type": "LocationFeatureSpecification", "name": "Pet friendly", "value": true }
         ],
         "makesOffer": [
-          { "@type": "Offer", "name": "European Plan", "price": "800", "priceCurrency": "INR", "description": "Per-head accommodation plan." },
-          { "@type": "Offer", "name": "Continental Plan", "price": "1300", "priceCurrency": "INR", "description": "Per-head breakfast/dinner plan." },
-          { "@type": "Offer", "name": "Modified American Plan", "price": "1800", "priceCurrency": "INR", "description": "Per-head meal-plan option." },
-          { "@type": "Offer", "name": "American Plan", "price": "2000", "priceCurrency": "INR", "description": "Per-head complete meal-plan option." }
+          { "@type": "Offer", "name": "European Plan - Rooms", "price": "1200", "priceCurrency": "INR", "description": "Per person per night, room accommodation." },
+          { "@type": "Offer", "name": "European Plan - Tents", "price": "1000", "priceCurrency": "INR", "description": "Per person per night, tent accommodation." },
+          { "@type": "Offer", "name": "Continental Plan - Rooms", "price": "1700", "priceCurrency": "INR", "description": "Per person per night, room accommodation." },
+          { "@type": "Offer", "name": "Continental Plan - Tents", "price": "1400", "priceCurrency": "INR", "description": "Per person per night, tent accommodation." },
+          { "@type": "Offer", "name": "Modified American Plan - Rooms", "price": "2000", "priceCurrency": "INR", "description": "Per person per night, room accommodation." },
+          { "@type": "Offer", "name": "Modified American Plan - Tents", "price": "1700", "priceCurrency": "INR", "description": "Per person per night, tent accommodation." },
+          { "@type": "Offer", "name": "American Plan - Rooms", "price": "2300", "priceCurrency": "INR", "description": "Per person per night, room accommodation." },
+          { "@type": "Offer", "name": "American Plan - Tents", "price": "1900", "priceCurrency": "INR", "description": "Per person per night, tent accommodation." }
         ]
       },
       {
@@ -118,7 +122,7 @@
             "name": "What are Camp Alpha's meal plan tariffs?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Camp Alpha lists per-head plans: European Plan at INR 800, Continental Plan at INR 1300, Modified American Plan at INR 1800 and American Plan at INR 2000. Contact for tariffs and other requirements."
+              "text": "Camp Alpha tariffs are per person per night. European Plan: rooms INR 1200 and tents INR 1000; Continental Plan: rooms INR 1700 and tents INR 1400; Modified American Plan: rooms INR 2000 and tents INR 1700; American Plan: rooms INR 2300 and tents INR 1900. Discounts depend on group size and holiday or non-holiday season."
             }
           },
           {
@@ -190,7 +194,7 @@
           <div class="trust-pills" aria-label="Highlights">
             <span>40+ Guest Capacity</span>
             <span>15 Furnished Tents</span>
-            <span>Meals From Rs 800/Head</span>
+            <span>Rooms From ₹1,200 · Tents From ₹1,000 per person/night</span>
             <span>Pet Friendly</span>
           </div>
         </div>
@@ -219,7 +223,7 @@
           </div>
           <div class="ribbon-item">
             <span>Tariffs</span>
-            <strong>Rs 800 to Rs 2000 per head</strong>
+            <strong>Rooms ₹1,200–₹2,300 · Tents ₹1,000–₹1,900 per person/night</strong>
           </div>
         </div>
       </div>
@@ -301,12 +305,41 @@
         </div>
 
         <div class="tariff-grid section-stack">
-          <article class="tariff-card reveal"><strong>European Plan</strong><span class="price">Rs 800 <span>/ head</span></span><p>Accommodation plan for guests who want the simplest stay option.</p></article>
-          <article class="tariff-card reveal"><strong>Continental Plan</strong><span class="price">Rs 1300 <span>/ head</span></span><p>Breakfast/dinner plan for guests who want meals handled by the host team.</p></article>
-          <article class="tariff-card reveal"><strong>Modified American Plan</strong><span class="price">Rs 1800 <span>/ head</span></span><p>A fuller meal-plan option for groups that want easier itinerary planning.</p></article>
-          <article class="tariff-card reveal"><strong>American Plan</strong><span class="price">Rs 2000 <span>/ head</span></span><p>Complete meal-plan comfort for families, teams and longer group stays.</p></article>
+          <article class="tariff-card reveal">
+            <strong>European Plan</strong>
+            <div class="tariff-prices">
+              <div class="tariff-price-option"><span>Rooms</span><span class="price">₹1,200 <small>/ person / night</small></span></div>
+              <div class="tariff-price-option"><span>Tents</span><span class="price">₹1,000 <small>/ person / night</small></span></div>
+            </div>
+            <p>Accommodation plan for guests who want the simplest stay option.</p>
+          </article>
+          <article class="tariff-card reveal">
+            <strong>Continental Plan</strong>
+            <div class="tariff-prices">
+              <div class="tariff-price-option"><span>Rooms</span><span class="price">₹1,700 <small>/ person / night</small></span></div>
+              <div class="tariff-price-option"><span>Tents</span><span class="price">₹1,400 <small>/ person / night</small></span></div>
+            </div>
+            <p>Breakfast/dinner plan for guests who want meals handled by the host team.</p>
+          </article>
+          <article class="tariff-card reveal">
+            <strong>Modified American Plan</strong>
+            <div class="tariff-prices">
+              <div class="tariff-price-option"><span>Rooms</span><span class="price">₹2,000 <small>/ person / night</small></span></div>
+              <div class="tariff-price-option"><span>Tents</span><span class="price">₹1,700 <small>/ person / night</small></span></div>
+            </div>
+            <p>A fuller meal-plan option for groups that want easier itinerary planning.</p>
+          </article>
+          <article class="tariff-card reveal">
+            <strong>American Plan</strong>
+            <div class="tariff-prices">
+              <div class="tariff-price-option"><span>Rooms</span><span class="price">₹2,300 <small>/ person / night</small></span></div>
+              <div class="tariff-price-option"><span>Tents</span><span class="price">₹1,900 <small>/ person / night</small></span></div>
+            </div>
+            <p>Complete meal-plan comfort for families, teams and longer group stays.</p>
+          </article>
         </div>
-        <p class="fine-print">Breakfast, dinner, coffee/tea and veg/non-veg food are available. Lunch is upon request. Starters and barbecue are paid extra. Contact for tariffs and other requirements.</p>
+        <p class="fine-print">Breakfast, dinner, coffee/tea and veg/non-veg food are available. Lunch is upon request. Starters and barbecue are paid extra.</p>
+        <p class="fine-print tariff-discount-note">Discounts are applicable based on group size and holiday and non-holiday seasons. Contact our team for the applicable rate.</p>
       </div>
     </section>
 
@@ -691,10 +724,10 @@
               <label for="home-meal-plan">Meal plan</label>
               <select id="home-meal-plan" name="meal-plan">
                 <option value="">Not sure yet</option>
-                <option>European Plan - Rs 800 per head</option>
-                <option>Continental Plan - Rs 1300 per head</option>
-                <option>Modified American Plan - Rs 1800 per head</option>
-                <option>American Plan - Rs 2000 per head</option>
+                <option>European Plan - Rooms ₹1,200 / Tents ₹1,000 per person per night</option>
+                <option>Continental Plan - Rooms ₹1,700 / Tents ₹1,400 per person per night</option>
+                <option>Modified American Plan - Rooms ₹2,000 / Tents ₹1,700 per person per night</option>
+                <option>American Plan - Rooms ₹2,300 / Tents ₹1,900 per person per night</option>
                 <option>Contact for tariffs and other requirements</option>
               </select>
             </div>
