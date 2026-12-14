@@ -3178,3 +3178,77 @@ body { background: var(--warm); color: var(--charcoal); font-family: var(--ui-fo
   .site-header .nav-actions { gap:8px; }
   .site-header .nav-actions [data-theme-toggle] { min-width:48px; }
 }
+
+
+/* Camp Alpha — section 01: editorial escape hero */
+.hero-escape {
+  position:relative; min-height:min(900px,100svh); height: min(900px,100svh);
+  display:flex; align-items:stretch; overflow:hidden; isolation:isolate;
+  background:#17221b; color:#fff;
+}
+.hero-escape .hero-media { position:absolute; inset:0; z-index:-2; }
+.hero-escape .hero-media img {
+  width:100%; height:100%; object-fit:cover; object-position:center 53%;
+  filter:none; transform:none;
+}
+.hero-escape .hero-shade {
+  position:absolute; inset:0; z-index:-1; pointer-events:none;
+  background:linear-gradient(90deg,rgba(9,18,14,.72) 0%,rgba(9,18,14,.36) 38%,rgba(9,18,14,.04) 72%),
+             linear-gradient(0deg,rgba(8,15,12,.42) 0%,transparent 34%);
+}
+.hero-escape .hero-grid {
+  position:relative; width:min(100% - 9vw,1500px); max-width:1500px;
+  min-height:inherit; height:100%; display:flex; align-items:center;
+  padding-top:clamp(150px,20vh,220px); padding-bottom:100px;
+}
+.hero-escape .hero-content { max-width:780px; margin:0; padding:0; }
+.hero-escape .hero-location {
+  display:flex; align-items:center; gap:13px; margin:0 0 28px;
+  color:#e4c99a; font:600 10px/1.4 "DM Sans",sans-serif;
+  letter-spacing:.24em; text-transform:uppercase;
+}
+.hero-escape .hero-location span { width:34px; height:1px; background:#d7b77d; }
+.hero-escape h1 {
+  max-width:850px; margin:0; color:#fff;
+  font:500 clamp(68px,8.3vw,128px)/.88 "Cormorant Garamond",Georgia,serif;
+  letter-spacing:-.045em; text-wrap:balance;
+}
+.hero-escape h1 em { color:#e4c99a; font-style:italic; font-weight:400; }
+.hero-escape .hero-copy {
+  max-width:490px; margin:30px 0 0; color:rgba(255,255,255,.88);
+  font:400 clamp(15px,1.15vw,18px)/1.8 "DM Sans",sans-serif;
+}
+.hero-escape .hero-actions { margin-top:34px; }
+.hero-escape .hero-book-link {
+  display:inline-flex; align-items:center; gap:30px; padding:16px 0;
+  border-bottom:1px solid rgba(228,201,154,.8); color:#fff;
+  font:600 12px/1 "DM Sans",sans-serif; letter-spacing:.12em;
+  text-transform:uppercase; text-decoration:none; transition:gap .25s ease,color .25s ease;
+}
+.hero-escape .hero-book-link span { color:#e4c99a; font-size:20px; line-height:0; }
+.hero-escape .hero-book-link:hover { gap:42px; color:#e4c99a; }
+.hero-escape .hero-bottom-note {
+  position:absolute; left:0; right:0; bottom:34px; display:flex;
+  justify-content:space-between; align-items:center; color:rgba(255,255,255,.7);
+  font:500 9px/1.4 "DM Sans",sans-serif; letter-spacing:.2em;
+}
+.hero-escape .hero-bottom-note span:first-child { color:#e4c99a; }
+@media(max-width:780px) {
+  .hero-escape { min-height:760px; height:88svh; }
+  .hero-escape .hero-media img { object-position:58% center; }
+  .hero-escape .hero-shade {
+    background:linear-gradient(90deg,rgba(8,17,13,.62),rgba(8,17,13,.14)),
+               linear-gradient(0deg,rgba(8,15,12,.56),transparent 65%);
+  }
+  .hero-escape .hero-grid { width:calc(100% - 44px); padding-top:150px; padding-bottom:110px; }
+  .hero-escape .hero-content { max-width:100%; }
+  .hero-escape .hero-location { margin-bottom:22px; font-size:9px; letter-spacing:.18em; }
+  .hero-escape h1 { font-size:clamp(60px,13vw,94px); }
+  .hero-escape .hero-copy { max-width:360px; margin-top:24px; font-size:15px; line-height:1.7; }
+  .hero-escape .hero-bottom-note { bottom:22px; font-size:8px; letter-spacing:.12em; }
+}
+@media(max-width:420px) {
+  .hero-escape .hero-grid { width:calc(100% - 36px); }
+  .hero-escape h1 { font-size:58px; }
+  .hero-escape .hero-bottom-note span:last-child { max-width:190px; text-align:right; }
+}
